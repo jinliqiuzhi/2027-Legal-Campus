@@ -1,0 +1,179 @@
+# 2027 法务校招岗位清单（每日更新）
+
+最近 30 天企业官网新发布的法务方向的校招岗位，共 91 个，每天自动更新。
+
+最近更新：2026-12-18（北京时间）
+
+> 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_legal_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
+
+按城市筛选更多法务校招岗位：[锦鲤求职 · 法务校招岗位](https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_legal_campus)
+
+## 按方向看
+
+| 方向 | 校招 | 实习 |
+|---|---|---|
+| 软件开发 | [软件开发校招](https://github.com/jinliqiuzhi/2027-Software-Engineer-Campus) | [软件开发实习](https://github.com/jinliqiuzhi/2027-Software-Engineer-Internship) |
+| 人工智能 | [人工智能校招](https://github.com/jinliqiuzhi/2027-AI-Campus) | [人工智能实习](https://github.com/jinliqiuzhi/2027-AI-Internship) |
+| 数据 | [数据校招](https://github.com/jinliqiuzhi/2027-Data-Campus) | [数据实习](https://github.com/jinliqiuzhi/2027-Data-Internship) |
+| 测试 | [测试校招](https://github.com/jinliqiuzhi/2027-QA-Campus) | [测试实习](https://github.com/jinliqiuzhi/2027-QA-Internship) |
+| 运维技术支持 | [运维技术支持校招](https://github.com/jinliqiuzhi/2027-DevOps-Campus) | [运维技术支持实习](https://github.com/jinliqiuzhi/2027-DevOps-Internship) |
+| 电子硬件 | [电子硬件校招](https://github.com/jinliqiuzhi/2027-Hardware-Campus) | [电子硬件实习](https://github.com/jinliqiuzhi/2027-Hardware-Internship) |
+| 产品经理 | [产品经理校招](https://github.com/jinliqiuzhi/2027-Product-Manager-Campus) | [产品经理实习](https://github.com/jinliqiuzhi/2027-Product-Manager-Internship) |
+| 运营客服 | [运营客服校招](https://github.com/jinliqiuzhi/2027-Operations-Campus) | [运营客服实习](https://github.com/jinliqiuzhi/2027-Operations-Internship) |
+| 市场营销 | [市场营销校招](https://github.com/jinliqiuzhi/2027-Marketing-Campus) | [市场营销实习](https://github.com/jinliqiuzhi/2027-Marketing-Internship) |
+| 财务 | [财务校招](https://github.com/jinliqiuzhi/2027-Accounting-Campus) | [财务实习](https://github.com/jinliqiuzhi/2027-Accounting-Internship) |
+| 销售 | [销售校招](https://github.com/jinliqiuzhi/2027-Sales-Campus) | [销售实习](https://github.com/jinliqiuzhi/2027-Sales-Internship) |
+| 证券基金期货 | — | [证券基金期货实习](https://github.com/jinliqiuzhi/2027-Securities-Internship) |
+| 机械 | [机械校招](https://github.com/jinliqiuzhi/2027-Mechanical-Campus) | — |
+| 电气自动化 | [电气自动化校招](https://github.com/jinliqiuzhi/2027-Electrical-Campus) | — |
+| 汽车 | [汽车校招](https://github.com/jinliqiuzhi/2027-Automotive-Campus) | — |
+| 生物医药 | [生物医药校招](https://github.com/jinliqiuzhi/2027-Biopharma-Campus) | — |
+| 技术项目管理 | [技术项目管理校招](https://github.com/jinliqiuzhi/2027-Project-Management-Campus) | — |
+| 人力资源 | [人力资源校招](https://github.com/jinliqiuzhi/2027-HR-Campus) | [人力资源实习](https://github.com/jinliqiuzhi/2027-HR-Internship) |
+| 行政 | [行政校招](https://github.com/jinliqiuzhi/2027-Admin-Campus) | [行政实习](https://github.com/jinliqiuzhi/2027-Admin-Internship) |
+| 法务 | **本页** | — |
+| 金融银行保险 | [金融银行保险校招](https://github.com/jinliqiuzhi/2027-Finance-Campus) | [金融银行保险实习](https://github.com/jinliqiuzhi/2027-Finance-Internship) |
+| 设计 | — | [设计实习](https://github.com/jinliqiuzhi/2027-Design-Internship) |
+| 质量安全 | [质量安全校招](https://github.com/jinliqiuzhi/2027-Quality-Safety-Campus) | [质量安全实习](https://github.com/jinliqiuzhi/2027-Quality-Safety-Internship) |
+| 生产营运 | [生产营运校招](https://github.com/jinliqiuzhi/2027-Manufacturing-Ops-Campus) | — |
+| 化工 | [化工校招](https://github.com/jinliqiuzhi/2027-Chemical-Campus) | — |
+| 能源环保 | [能源环保校招](https://github.com/jinliqiuzhi/2027-Energy-Environment-Campus) | — |
+| 医疗临床 | [医疗临床校招](https://github.com/jinliqiuzhi/2027-Medical-Campus) | — |
+| 建筑工程 | [建筑工程校招](https://github.com/jinliqiuzhi/2027-Construction-Campus) | — |
+| 供应链物流 | [供应链物流校招](https://github.com/jinliqiuzhi/2027-Supply-Chain-Campus) | — |
+| 采购贸易 | [采购贸易校招](https://github.com/jinliqiuzhi/2027-Procurement-Trade-Campus) | — |
+| 教育培训 | [教育培训校招](https://github.com/jinliqiuzhi/2027-Education-Campus) | — |
+| 传媒影视直播 | [传媒影视直播校招](https://github.com/jinliqiuzhi/2027-Media-Campus) | [传媒影视直播实习](https://github.com/jinliqiuzhi/2027-Media-Internship) |
+| 咨询翻译法律 | [咨询翻译法律校招](https://github.com/jinliqiuzhi/2027-Consulting-Campus) | [咨询翻译法律实习](https://github.com/jinliqiuzhi/2027-Consulting-Internship) |
+| 零售餐饮服务 | [零售餐饮服务校招](https://github.com/jinliqiuzhi/2027-Service-Campus) | [零售餐饮服务实习](https://github.com/jinliqiuzhi/2027-Service-Internship) |
+| 全部方向 | [近 7 天新岗位汇总（校招/社招/实习）](https://github.com/jinliqiuzhi/2027-Jobs) | |
+
+## 目录
+
+- [法务专员/助理](#法务专员助理)（69）
+- [法律顾问](#法律顾问)（6）
+- [法务经理/主管](#法务经理主管)（5）
+- [法务总监](#法务总监)（1）
+- [其他](#其他)（10）
+
+## 法务专员/助理
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 金山云 | 27届校招-国际化法务BP(J19362) | 北京 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1214866.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国瑞林 | 法律合规专员(J10557) | 南昌 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1212885.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中电国瑞供应链管理 | 法务助理 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211459.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中电国瑞供应链管理 | 法务助理 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211416.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中电国瑞供应链管理 | 法务助理 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211366.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 国家电投集团创新投资 | 【校招】法律与风险管理部（法务共享中心）业务员 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211462.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 国家电投集团创新投资 | 【校招】法律与风险管理部（法务共享中心）业务员 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211419.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国核能电力 | 法律中心-经营法务岗（2027届）(J31733) | 杭州 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1211881.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 湖北分公司 | 人保财险公司-湖北分公司-综合类-法律岗-2027届校招（武汉本部）(J81080) | 武汉 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210810.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 湖南宝山有色金属矿业 | 法务专干 | 郴州 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210466.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国电信南宁分公司 | 综合法务（南宁） | 南宁 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1208013.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国电信南宁分公司 | 综合法务（南宁） | 南宁 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206919.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 招商局集团 | 法律事务岗(J34583) | 深圳 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207289.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 深圳海外装饰工程 | 法务管理岗（2027校园招聘） | — | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206314.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 广东省机场管理集团有限公司揭阳潮汕机场公司 | 法务专员（2027届启航人才） | 揭阳 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204417.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 国家电投集团江西电力 | 法律类岗位 | 汕头 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204253.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 国家电投集团江西电力 | 法律类岗位 | 汕头 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1204210.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 国家核电技术 | 法律风险管理 （经管培优） | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199307.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 国家核电技术 | 法律风险管理 （经管培优） | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199266.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 北京城建集团 | 法务合规专员 | 北京 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199458.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 国电投绿色能源 | 法律事务 | 长春 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199306.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 国电投绿色能源 | 法律事务 | 长春 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199265.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 宜宾人才发展集团 | 四川三江新能源供应链科技有限责任公司-法务专员-A000GC | 宜宾 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197162.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 仁洁智能科技 | 法务初级专员 27届秋招 | 合肥 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197235.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国电信玉林分公司 | 综合法务（玉林） | 玉林 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1198652.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国电信玉林分公司 | 综合法务（玉林） | 玉林 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1196805.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国电信北海分公司 | 综合法务（北海） | 北海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1196800.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 国家电投集团新疆能源化工 | 法律事务岗 | 阿克苏、喀什、和田 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1199310.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 国家电投集团新疆能源化工 | 法律事务岗 | 阿克苏、喀什、和田 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1199269.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中外运集装箱运输 | 法务(J10267) | 大连 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1195825.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 国家电投集团河北电力 | 法务综合岗 | — | 2026-12-05 | — | [投递](https://jinliqiuzhi.com/jobs/1194802.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 国家电投集团河北电力 | 法务综合岗 | — | 2026-12-05 | — | [投递](https://jinliqiuzhi.com/jobs/1194722.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国旅游集团 | 法务岗 | — | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192824.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中建七局第四建筑 | 中建七局四公司2027校招-法务合约岗 | 西安、郑州、深圳 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192076.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中建七局第四建筑 | 中建七局四公司2027校招-法务合约岗 | 西安、郑州、深圳 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1191806.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国电信 | 法律管理 | 重庆 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1190913.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国电信 | 法律管理 | 重庆 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1184358.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 零跑汽车 | 校招-合规管理工程师（钱塘）(J18246) | 杭州 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1190167.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 联芸科技 | 法务 | 杭州 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1190241.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 东风汽车 | 法务业务-集团机关 | 武汉 | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1188725.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 北电数智 | IPO/投融资法务岗 | 北京 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1186210.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 浙江新和成 | IT岗 数智化合规治理专员（2027）(J12226) | 绍兴 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1191523.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国平安 | 27届江苏分公司法律合规管培生 | 南京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1190395.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中交华南建设发展 | 2027届校招中交华南建设法律合规岗(J49440) | 深圳、东莞 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1186466.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 阿里巴巴 | 盒马星管培生（法务方向） | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1187180.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 河南省视博电子 | 法务 | 郑州 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1188714.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 德赛电池 | 法务专员 | 惠州 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183741.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 锦州新时代集装箱码头 | 行政人事部企业管理岗 | 锦州 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183006.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 上海中远海运重工 | 通用管理岗（2027届校招-法务岗） | 上海 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1182427.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 泰康 | 总公司-产品法务岗（应届生）(J90191) | 北京 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1178909.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 骆驼 | 法务部-管培生(J11525) | 襄阳 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1179276.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中建六局第八建设 | 2027届法务管理岗-秋招 | 广州、合肥 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1182742.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中建六局第八建设 | 2027届法务管理岗-秋招 | 广州、合肥 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1182336.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国平安财产保险股份有限公司莆田中心支公司 | 2027届福建分公司法学管培生 | — | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1180661.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国旅游集团 | 风控合规岗 | 中卫 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1174010.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国旅游集团 | 法律综合 | 大理白族自治州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1173970.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国旅游集团 | 法务助理 | 崇左 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1173895.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 德银天下国际发展 | 风险合规大学生（国际）(J11971) | — | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1176198.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 公诚管理咨询 | 法务专员 | 广州 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1174200.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 公诚管理咨询 | 法务专员 | 广州 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1173972.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 康龙化成新药技术 | 2027-法务专员(诉讼仲裁方向)-北京 | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1172593.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 柏楚电子 | 校招-法务BP(J10920) | 上海 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1169656.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 骏安供应链科技 | 骏安供应链科技有限公司法务综合岗 | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1165788.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 泰康 | 法务管理(J90849) | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165840.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 江苏新合路航运 | 风控管理员 | 苏州 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163381.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 绿源集团控股 | 法务专员(J11390) | 金华 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161699.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中色正锐铜业 | 法律风控部法律合规科科员 | 聊城 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1156797.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 内蒙古航天金岗重工 | 法务事务岗 | 呼和浩特 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1156680.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 内蒙古航天金岗重工 | 法务事务岗 | 呼和浩特 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1156458.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+
+## 法律顾问
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 国家电投集团福建电力 | 法务管理岗 | — | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1204213.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%BE%8B%E9%A1%BE%E9%97%AE) |
+| 上海长江轮船 | 风险与内控 | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199471.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%BE%8B%E9%A1%BE%E9%97%AE) |
+| 中国电信北海分公司 | 综合法务（北海） | 北海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1198647.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%BE%8B%E9%A1%BE%E9%97%AE) |
+| 雄安科学园发展集团 | 法律合规岗 | — | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1173610.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%BE%8B%E9%A1%BE%E9%97%AE) |
+| 江苏港口集装箱集团 | 海外运营协调岗（阿拉伯语） | 苏州 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172742.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%BE%8B%E9%A1%BE%E9%97%AE) |
+| 江苏新合路航运 | 海外运营协调岗 | 苏州 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163379.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%BE%8B%E9%A1%BE%E9%97%AE) |
+
+## 法务经理/主管
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 国家电投集团云南国际电力投资 | 法律事务 | — | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199304.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1) |
+| 国家电投集团云南国际电力投资 | 法律事务 | — | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199263.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1) |
+| 中外运集装箱运输 | 法务(J10271) | 上海 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1195836.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1) |
+| 中国旅游集团 | 法务管理岗 | 廊坊 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1188196.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1) |
+| 中核科技发展 | 中核科技-法务经理岗(J31664) | 天津 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1186793.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E7%BB%8F%E7%90%86%2F%E4%B8%BB%E7%AE%A1) |
+
+## 法务总监
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 华润 | 总法律顾问（法律合规部总经理） | 常州 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1167369.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E6%80%BB%E7%9B%91) |
+
+## 其他
+
+| 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
+|---|---|---|---|---|---|
+| 中国一汽 | 【2027】法学（无锡） | 无锡 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202314.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other) |
+| 国家电投集团福建电力 | 法务管理岗 | — | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1204256.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other) |
+| 一汽出行科技 | 职能岗（法务专业）【2027校园招聘】 | 长春 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1202315.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other) |
+| 中建科技集团 | 校招-法务管理岗 | 广州、珠海 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194646.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other) |
+| 中建科技集团 | 校招-法务管理岗 | 广州、珠海 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194345.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other) |
+| 山东中建城市发展 | 山东中建城市发展有限公司-法务管理岗 | 上海 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1185825.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other) |
+| 王老吉饮料集团 | 【27校招】管培生-法务 | 广州 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1169813.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other) |
+| 国电投宁夏能源铝业有限公司临河发电分公司 | 法律事务 | 银川 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1167339.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other) |
+| 国电投宁夏能源铝业科技工程 | 法律事务管理 | 吴忠 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1168646.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other) |
+| 国电投宁夏能源铝业科技工程 | 法律事务管理 | 吴忠 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1168592.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other) |
+
+## 说明
+
+- 岗位来自企业官网和官方招聘系统公开发布的信息，只列在招岗位。投递以企业官网为准。
+- 每天北京时间 9 点左右更新，超过 30 天或已停招的岗位会移出。
+- 岗位信息有误、需要下架，请提 Issue。
