@@ -1,8 +1,8 @@
 # 2027 法务校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的法务方向的校招岗位，共 92 个，每天自动更新。
+最近 30 天企业官网新发布的法务方向的校招岗位，共 93 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_legal_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -54,7 +54,7 @@
 - [法律顾问](#法律顾问)（6）
 - [法务经理/主管](#法务经理主管)（5）
 - [法务总监](#法务总监)（1）
-- [其他](#其他)（11）
+- [其他](#其他)（12）
 
 ## 法务专员/助理
 
@@ -72,6 +72,7 @@
 | 国家电投集团创新投资 | 【校招】法律与风险管理部（法务共享中心）业务员 | 北京 | 2026-12-16 | — | [投递](https://jinliqiuzhi.com/jobs/1211419.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 中国核能电力 | 法律中心-经营法务岗（2027届）(J31733) | 杭州 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1211881.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 湖北分公司 | 人保财险公司-湖北分公司-综合类-法律岗-2027届校招（武汉本部）(J81080) | 武汉 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210810.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
+| 中国外运长航集团 | 法律合规岗(J10131) | 北京 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1216994.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 湖南宝山有色金属矿业 | 法务专干 | 郴州 | 2026-12-15 | — | [投递](https://jinliqiuzhi.com/jobs/1210466.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 中国电信南宁分公司 | 综合法务（南宁） | 南宁 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1208013.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 中国电信南宁分公司 | 综合法务（南宁） | 南宁 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1206919.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
@@ -128,7 +129,6 @@
 | 骏安供应链科技 | 骏安供应链科技有限公司法务综合岗 | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1165788.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 泰康 | 法务管理(J90849) | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165840.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 | 江苏新合路航运 | 风控管理员 | 苏州 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163381.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
-| 绿源集团控股 | 法务专员(J11390) | 金华 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161699.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86) |
 
 ## 法律顾问
 
@@ -161,6 +161,7 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 中央新闻纪录电影制片厂 | 综合管理（监察方向）1人 | 北京 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1216955.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other) |
 | 中国一汽 | 【2027】法学（无锡） | 无锡 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1202314.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other) |
 | 国家电投集团福建电力 | 法务管理岗 | — | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1204256.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other) |
 | 一汽出行科技 | 职能岗（法务专业）【2027校园招聘】 | 长春 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1202315.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other) |
