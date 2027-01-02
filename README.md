@@ -1,8 +1,8 @@
 # 2027 法务校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的法务方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **91** 个，每天自动更新。
+最近 30 天企业官网新发布的法务方向的校招岗位，兼顾 2026 届春招补录与 2027 届校招，共 **88** 个，每天自动更新。
 
-最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-02**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>91</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_legal_campus">锦鲤求职 · 法务校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>88</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_legal_campus">锦鲤求职 · 法务校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/consulting.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_legal_campus">
@@ -30,11 +30,11 @@
 
 ## 目录
 
-- [法务专员/助理](#法务专员助理)（69）
+- [法务专员/助理](#法务专员助理)（65）
 - [法律顾问](#法律顾问)（9）
 - [法务经理/主管](#法务经理主管)（5）
 - [法务总监](#法务总监)（1）
-- [其他](#其他)（7）
+- [其他](#其他)（8）
 
 ## 法务专员/助理
 
@@ -60,6 +60,7 @@
 | **河钢股份** | **[法务管理](https://jinliqiuzhi.com/jobs/1228569.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 北京 | 2026-12-25 | — |
 | **厦门中远海运集装箱运输** | **[法务风控岗](https://jinliqiuzhi.com/jobs/1225386.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 厦门 | 2026-12-25 | — |
 | **人保寿险甘肃省分公司** | **[人保寿险-甘肃分公司-综合类-法律事务岗/授权管理岗-2027届校招（省分本部）(J81178)](https://jinliqiuzhi.com/jobs/1225080.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 兰州 | 2026-12-24 | — |
+| **中国重汽** | **[法务类（国内）](https://jinliqiuzhi.com/jobs/1224826.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 济南 | 2026-12-24 | — |
 | **青岛中远海运物流** | **[法务与风险管理部/安全监管部法务保障室法务专员](https://jinliqiuzhi.com/jobs/1223648.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 青岛 | 2026-12-24 | — |
 | **五矿矿业控股** | **[纪检监察岗](https://jinliqiuzhi.com/jobs/1221632.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 合肥 | 2026-12-23 | — |
 | **浙江前程石化** | **[法务培训生（涉外法务）](https://jinliqiuzhi.com/jobs/1223034.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 宁波 | 2026-12-23 | — |
@@ -104,11 +105,6 @@
 | **国家电投集团河北电力** | **[法务综合岗](https://jinliqiuzhi.com/jobs/1194802.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | — | 2026-12-05 | — |
 | ↳ | **[法务综合岗](https://jinliqiuzhi.com/jobs/1194722.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | — | 2026-12-05 | — |
 | **中国旅游集团** | **[法务岗](https://jinliqiuzhi.com/jobs/1192824.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | — | 2026-12-04 | — |
-| **中建七局第四建筑** | **[中建七局四公司2027校招-法务合约岗](https://jinliqiuzhi.com/jobs/1192076.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 西安、郑州、深圳 | 2026-12-04 | — |
-| ↳ | **[中建七局四公司2027校招-法务合约岗](https://jinliqiuzhi.com/jobs/1191806.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 西安、郑州、深圳 | 2026-12-04 | — |
-| **中国电信** | **[法律管理](https://jinliqiuzhi.com/jobs/1190913.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 重庆 | 2026-12-03 | — |
-| ↳ | **[法律管理](https://jinliqiuzhi.com/jobs/1184358.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 重庆 | 2026-12-03 | — |
-| **零跑汽车** | **[校招-合规管理工程师（钱塘）(J18246)](https://jinliqiuzhi.com/jobs/1190167.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=%E6%B3%95%E5%8A%A1%E4%B8%93%E5%91%98%2F%E5%8A%A9%E7%90%86)** | 杭州 | 2026-12-03 | — |
 
 ## 法律顾问
 
@@ -144,6 +140,7 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **中国重汽** | **[法务类（海外）](https://jinliqiuzhi.com/jobs/1224828.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other)** | — | 2026-12-24 | — |
 | **五矿矿业控股** | **[纪检监察岗](https://jinliqiuzhi.com/jobs/1221730.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other)** | 合肥 | 2026-12-23 | — |
 | **中建四局绿色建筑科技** | **[法务管理岗](https://jinliqiuzhi.com/jobs/1219659.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other)** | 广州 | 2026-12-22 | — |
 | **中央新闻纪录电影制片厂** | **[综合管理（监察方向）1人](https://jinliqiuzhi.com/jobs/1216955.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_legal_campus&utm_content=other)** | 北京 | 2026-12-18 | — |
